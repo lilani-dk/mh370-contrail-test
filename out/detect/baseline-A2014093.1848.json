@@ -1,0 +1,92 @@
+{
+ "pass_name": "VIIRS A2014093.1848",
+ "box": [
+  2.5,
+  8.6,
+  92.0,
+  97.5
+ ],
+ "wind_grid_ms": [
+  -30.0,
+  30.0,
+  3.0
+ ],
+ "n_null": 100,
+ "clear_fraction": 0.02919520841475874,
+ "hp_sd_K": 0.7353473901748657,
+ "modes": {
+  "CTT": {
+   "weight": 0.3874,
+   "aircraft_in_image": true,
+   "curve_until_utc": "666:50:26.18",
+   "curve_km": 480,
+   "age_min": [
+    0.0,
+    32.98
+   ],
+   "aircraft_true": [
+    5.1009,
+    94.2983
+   ],
+   "aircraft_shown": [
+    5.1143,
+    94.2054
+   ],
+   "whole": {
+    "note": "too little clear sky"
+   },
+   "young_12min": {
+    "note": "too little clear sky"
+   }
+  },
+  "LNAV": {
+   "weight": 0.6126,
+   "aircraft_in_image": true,
+   "curve_until_utc": "666:50:26.18",
+   "curve_km": 466,
+   "age_min": [
+    0.06,
+    32.98
+   ],
+   "aircraft_true": [
+    5.1232,
+    94.3486
+   ],
+   "aircraft_shown": [
+    5.1369,
+    94.2564
+   ],
+   "whole": {
+    "note": "too little clear sky"
+   },
+   "young_12min": {
+    "note": "too little clear sky"
+   }
+  },
+  "CMT": {
+   "weight": 0,
+   "aircraft_in_image": true,
+   "curve_until_utc": "666:50:13.73",
+   "curve_km": 502,
+   "age_min": [
+    0.07,
+    32.98
+   ],
+   "aircraft_true": [
+    5.8845,
+    93.866
+   ],
+   "aircraft_shown": [
+    5.8987,
+    93.7629
+   ],
+   "whole": {
+    "note": "too little clear sky"
+   },
+   "young_12min": {
+    "note": "too little clear sky"
+   }
+  }
+ },
+ "injection_check_max_abs_K": 0.1485610008239746
+}

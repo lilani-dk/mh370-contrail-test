@@ -1,0 +1,143 @@
+{
+ "pass_name": "Aqua MODIS A2014066.1905",
+ "box": [
+  2.5,
+  8.6,
+  92.0,
+  97.5
+ ],
+ "wind_grid_ms": [
+  -30.0,
+  30.0,
+  3.0
+ ],
+ "n_null": 300,
+ "clear_fraction": 0.9997578899396149,
+ "hp_sd_K": 0.07869576662778854,
+ "modes": {
+  "CTT": {
+   "weight": 0.3874,
+   "aircraft_in_image": false,
+   "curve_until_utc": "19:10:00.69",
+   "curve_km": 444,
+   "age_min": [
+    16.74,
+    47.44
+   ],
+   "aircraft_true": [
+    3.179,
+    94.0715
+   ],
+   "aircraft_shown": [
+    3.1852,
+    94.0224
+   ],
+   "whole": {
+    "score_K": 0.0233,
+    "best_wind_ms": [
+     24.0,
+     30.0
+    ],
+    "best_height_km": 9.5,
+    "clear_samples": 444,
+    "null_mean_K": 0.0188,
+    "null_sd_K": 0.0089,
+    "null_p99_K": 0.0531,
+    "n_null": 300,
+    "p": 0.2027,
+    "injected_found": {
+     "0.05": "0/8",
+     "0.1": "8/8",
+     "0.2": "8/8",
+     "0.5": "8/8"
+    }
+   },
+   "young_12min": {
+    "note": "too little clear sky"
+   }
+  },
+  "LNAV": {
+   "weight": 0.6126,
+   "aircraft_in_image": false,
+   "curve_until_utc": "19:10:00.69",
+   "curve_km": 434,
+   "age_min": [
+    16.5,
+    47.44
+   ],
+   "aircraft_true": [
+    3.1762,
+    94.1051
+   ],
+   "aircraft_shown": [
+    3.1822,
+    94.0565
+   ],
+   "whole": {
+    "score_K": 0.0207,
+    "best_wind_ms": [
+     24.0,
+     30.0
+    ],
+    "best_height_km": 9.5,
+    "clear_samples": 434,
+    "null_mean_K": 0.0193,
+    "null_sd_K": 0.0092,
+    "null_p99_K": 0.0484,
+    "n_null": 300,
+    "p": 0.3289,
+    "injected_found": {
+     "0.05": "0/8",
+     "0.1": "7/8",
+     "0.2": "8/8",
+     "0.5": "8/8"
+    }
+   },
+   "young_12min": {
+    "note": "too little clear sky"
+   }
+  },
+  "CMT": {
+   "weight": 0,
+   "aircraft_in_image": false,
+   "curve_until_utc": "19:10:00.69",
+   "curve_km": 547,
+   "age_min": [
+    11.23,
+    47.44
+   ],
+   "aircraft_true": [
+    4.1413,
+    93.7966
+   ],
+   "aircraft_shown": [
+    4.1483,
+    93.7404
+   ],
+   "whole": {
+    "score_K": 0.0146,
+    "best_wind_ms": [
+     27.0,
+     27.0
+    ],
+    "best_height_km": 9.5,
+    "clear_samples": 547,
+    "null_mean_K": 0.0158,
+    "null_sd_K": 0.0062,
+    "null_p99_K": 0.0328,
+    "n_null": 300,
+    "p": 0.5116,
+    "injected_found": {
+     "0.05": "6/8",
+     "0.1": "8/8",
+     "0.2": "8/8",
+     "0.5": "8/8"
+    }
+   },
+   "young_12min": {
+    "note": "too little clear sky"
+   }
+  }
+ },
+ "injection_check_max_abs_K": 0.0540468767285347
+}

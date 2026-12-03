@@ -1,0 +1,194 @@
+{
+ "pass_name": "VIIRS A2014045.1848",
+ "box": [
+  2.5,
+  8.6,
+  92.0,
+  97.5
+ ],
+ "wind_grid_ms": [
+  -30.0,
+  30.0,
+  3.0
+ ],
+ "n_null": 100,
+ "clear_fraction": 0.9520981560658336,
+ "hp_sd_K": 0.29613932967185974,
+ "modes": {
+  "CTT": {
+   "weight": 0.3874,
+   "aircraft_in_image": true,
+   "curve_until_utc": "-486:49:07.71",
+   "curve_km": 480,
+   "age_min": [
+    0.0,
+    33.01
+   ],
+   "aircraft_true": [
+    5.1009,
+    94.2983
+   ],
+   "aircraft_shown": [
+    5.1137,
+    94.2046
+   ],
+   "whole": {
+    "score_K": 0.0168,
+    "best_wind_ms": [
+     0.0,
+     27.0
+    ],
+    "best_height_km": 10.668,
+    "clear_samples": 477,
+    "null_mean_K": 0.0386,
+    "null_sd_K": 0.0405,
+    "null_p99_K": 0.1549,
+    "n_null": 100,
+    "p": 0.7228,
+    "injected_found": {
+     "0.05": "0/8",
+     "0.1": "0/8",
+     "0.2": "3/8",
+     "0.5": "8/8"
+    }
+   },
+   "young_12min": {
+    "score_K": 0.01,
+    "best_wind_ms": [
+     0.0,
+     30.0
+    ],
+    "best_height_km": 10.668,
+    "clear_samples": 183,
+    "null_mean_K": 0.0429,
+    "null_sd_K": 0.0667,
+    "null_p99_K": 0.2644,
+    "n_null": 100,
+    "p": 0.6931,
+    "injected_found": {
+     "0.05": "0/8",
+     "0.1": "0/8",
+     "0.2": "0/8",
+     "0.5": "8/8"
+    }
+   }
+  },
+  "LNAV": {
+   "weight": 0.6126,
+   "aircraft_in_image": true,
+   "curve_until_utc": "-486:49:07.71",
+   "curve_km": 466,
+   "age_min": [
+    0.06,
+    33.01
+   ],
+   "aircraft_true": [
+    5.1232,
+    94.3486
+   ],
+   "aircraft_shown": [
+    5.1364,
+    94.2556
+   ],
+   "whole": {
+    "score_K": 0.027,
+    "best_wind_ms": [
+     30.0,
+     -27.0
+    ],
+    "best_height_km": 9.5,
+    "clear_samples": 466,
+    "null_mean_K": 0.036,
+    "null_sd_K": 0.0346,
+    "null_p99_K": 0.1251,
+    "n_null": 100,
+    "p": 0.4851,
+    "injected_found": {
+     "0.05": "0/8",
+     "0.1": "0/8",
+     "0.2": "8/8",
+     "0.5": "8/8"
+    }
+   },
+   "young_12min": {
+    "score_K": 0.0099,
+    "best_wind_ms": [
+     -12.0,
+     27.0
+    ],
+    "best_height_km": 9.5,
+    "clear_samples": 188,
+    "null_mean_K": 0.0395,
+    "null_sd_K": 0.0505,
+    "null_p99_K": 0.1999,
+    "n_null": 100,
+    "p": 0.6733,
+    "injected_found": {
+     "0.05": "0/8",
+     "0.1": "0/8",
+     "0.2": "0/8",
+     "0.5": "8/8"
+    }
+   }
+  },
+  "CMT": {
+   "weight": 0,
+   "aircraft_in_image": true,
+   "curve_until_utc": "-486:48:57.04",
+   "curve_km": 503,
+   "age_min": [
+    0.03,
+    33.01
+   ],
+   "aircraft_true": [
+    5.881,
+    93.8659
+   ],
+   "aircraft_shown": [
+    5.8961,
+    93.7623
+   ],
+   "whole": {
+    "score_K": 0.0081,
+    "best_wind_ms": [
+     -30.0,
+     -30.0
+    ],
+    "best_height_km": 10.668,
+    "clear_samples": 503,
+    "null_mean_K": 0.0346,
+    "null_sd_K": 0.0323,
+    "null_p99_K": 0.1352,
+    "n_null": 100,
+    "p": 0.8218,
+    "injected_found": {
+     "0.05": "0/8",
+     "0.1": "0/8",
+     "0.2": "4/8",
+     "0.5": "8/8"
+    }
+   },
+   "young_12min": {
+    "score_K": 0.003,
+    "best_wind_ms": [
+     -27.0,
+     -30.0
+    ],
+    "best_height_km": 12.0,
+    "clear_samples": 165,
+    "null_mean_K": 0.029,
+    "null_sd_K": 0.0392,
+    "null_p99_K": 0.2032,
+    "n_null": 100,
+    "p": 0.7921,
+    "injected_found": {
+     "0.05": "0/8",
+     "0.1": "0/8",
+     "0.2": "0/8",
+     "0.5": "8/8"
+    }
+   }
+  }
+ },
+ "injection_check_max_abs_K": 0.10029453039169312
+}

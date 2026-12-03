@@ -1,0 +1,143 @@
+{
+ "pass_name": "VIIRS A2014050.1854",
+ "box": [
+  2.5,
+  8.6,
+  92.0,
+  97.5
+ ],
+ "wind_grid_ms": [
+  -30.0,
+  30.0,
+  3.0
+ ],
+ "n_null": 100,
+ "clear_fraction": 0.4815914736174768,
+ "hp_sd_K": 0.356900691986084,
+ "modes": {
+  "CTT": {
+   "weight": 0.3874,
+   "aircraft_in_image": true,
+   "curve_until_utc": "-366:55:31.31",
+   "curve_km": 480,
+   "age_min": [
+    0.0,
+    33.01
+   ],
+   "aircraft_true": [
+    5.0969,
+    94.2979
+   ],
+   "aircraft_shown": [
+    5.1078,
+    94.2295
+   ],
+   "whole": {
+    "score_K": 0.0873,
+    "best_wind_ms": [
+     18.0,
+     9.0
+    ],
+    "best_height_km": 10.668,
+    "clear_samples": 204,
+    "null_mean_K": 0.0598,
+    "null_sd_K": 0.0436,
+    "null_p99_K": 0.1603,
+    "n_null": 100,
+    "p": 0.2178,
+    "injected_found": {
+     "0.05": "0/8",
+     "0.1": "0/8",
+     "0.2": "1/8",
+     "0.5": "5/8"
+    }
+   },
+   "young_12min": {
+    "note": "too little clear sky"
+   }
+  },
+  "LNAV": {
+   "weight": 0.6126,
+   "aircraft_in_image": true,
+   "curve_until_utc": "-366:55:29.53",
+   "curve_km": 466,
+   "age_min": [
+    0.06,
+    33.01
+   ],
+   "aircraft_true": [
+    5.1232,
+    94.3486
+   ],
+   "aircraft_shown": [
+    5.133,
+    94.2806
+   ],
+   "whole": {
+    "score_K": 0.0873,
+    "best_wind_ms": [
+     18.0,
+     9.0
+    ],
+    "best_height_km": 10.668,
+    "clear_samples": 198,
+    "null_mean_K": 0.0617,
+    "null_sd_K": 0.0466,
+    "null_p99_K": 0.2002,
+    "n_null": 100,
+    "p": 0.2178,
+    "injected_found": {
+     "0.05": "0/8",
+     "0.1": "0/8",
+     "0.2": "1/8",
+     "0.5": "8/8"
+    }
+   },
+   "young_12min": {
+    "note": "too little clear sky"
+   }
+  },
+  "CMT": {
+   "weight": 0,
+   "aircraft_in_image": true,
+   "curve_until_utc": "-366:55:18.86",
+   "curve_km": 503,
+   "age_min": [
+    0.03,
+    33.01
+   ],
+   "aircraft_true": [
+    5.881,
+    93.8659
+   ],
+   "aircraft_shown": [
+    5.8927,
+    93.7879
+   ],
+   "whole": {
+    "score_K": 0.0719,
+    "best_wind_ms": [
+     27.0,
+     -15.0
+    ],
+    "best_height_km": 12.0,
+    "clear_samples": 221,
+    "null_mean_K": 0.0584,
+    "null_sd_K": 0.04,
+    "null_p99_K": 0.1708,
+    "n_null": 100,
+    "p": 0.3168,
+    "injected_found": {
+     "0.05": "0/8",
+     "0.1": "0/8",
+     "0.2": "5/8",
+     "0.5": "4/8"
+    }
+   },
+   "young_12min": {
+    "note": "too little clear sky"
+   }
+  }
+ },
+ "injection_check_max_abs_K": 0.11247774958610535
+}

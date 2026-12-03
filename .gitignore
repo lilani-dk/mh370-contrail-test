@@ -1,0 +1,10 @@
+# NASA files: download with scripts/get-data.sh
+data/granules/
+data/baseline/
+data/vbd/
+*.nc
+*.hdf
+# tokens
+*token*
+.cdsapirc
+.env
